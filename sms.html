@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Text Jennifer Rashell</title>
+</head>
+
+<body style="background:white;text-align:center;font-family:Arial;padding:40px 20px;">
+
+<h2 style="color:#00B5B3;">Let's Connect!</h2>
+
+<p>Opening your messaging app...</p>
+
+<a id="smsButton" href="sms:+13236868323"
+style="display:inline-block;background:#F28C38;color:white;padding:18px 30px;border-radius:12px;text-decoration:none;font-weight:bold;">
+Shoot Me a Text!
+</a>
+
+<p>Tap above if your messages don't open automatically.</p>
+
+<script>
+const phone = "+13236868323";
+const message = encodeURIComponent(
+"Hi Jennifer! It was great connecting with you. My name is: "
+);
+const isApple = /iPhone|iPad|iPod/i.test(navigator.userAgent);
+const smsLink = "sms:" + phone + (isApple ? "&" : "?") + "body=" + message;
+
+document.getElementById("smsButton").href = smsLink;
+window.location.href = smsLink;
+</script>
+
+</body>
+</html>
